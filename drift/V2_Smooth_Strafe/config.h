@@ -67,13 +67,6 @@ SOFTWARE. */
 #define I2C1_SCL_PIN GP13
 #define OLED_DISPLAY_128X64
 
-/* Audio Definitions */
-#ifdef AUDIO_ENABLE
-#	define AUDIO_PIN GP1
-#	define AUDIO_PWM_DRIVER PWMD0
-#	define AUDIO_PWM_CHANNEL RP2040_PWM_CHANNEL_B
-#endif
-
 //#define NO_ACTION_MACRO
 //#define NO_ACTION_FUNCTION
 

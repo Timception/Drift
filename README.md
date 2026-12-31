@@ -88,13 +88,17 @@ Dimensions: Width: 128mm, Length: 196mm
 
 - You can [download the Vial App](https://get.vial.today/download/) to see where all your keys are, this is a must.  
   
-- To turn off the beeping sounds you can press "Audio Toggle" found on the last layer (then on the left encoder).  
+- The current firmware (**V2 Smooth Strafe**) has no beeping sounds or Music Mode. Pressing either encoder mutes your computer's sound.  
 
-- This keyboard also has a [Music Mode](https://docs.qmk.fm/features/audio#music-mode) (an interesting feature that could be implemented and therefore, was implemented).  
+- **Smooth Strafe:** if you hold `A` and press `D` (or the other way around), the newest key wins. When you let go of it, the first key takes over again if you are still holding it. This makes changing direction in games smoother.  
 
-  - By pressing the left encoder on the default layer you will toggle [Music Mode](https://docs.qmk.fm/features/audio#music-mode). Your keyboard is now a musical instrument and unusable until you press "Music Toggle" again (you won't hear anything unless audio is on through Audio Toggle).  
+- **Only for older firmware with sounds:**  
 
-   - These audio toggles can be found in the Quantum section of the vial app (I have disabled this by default recently because almost everyone asks how to turn it off).  
+  - To turn off the beeping sounds, press "Audio Toggle" on the last layer (press the left encoder).  
+
+  - If your keys play notes instead of typing, you are in [Music Mode](https://docs.qmk.fm/features/audio#music-mode). Press the left encoder on the default layer to leave it.  
+
+  - These toggles can be found in the Quantum section of the Vial app.  
 
 - The three curved keys on the bottom of each half are called the "Thumb Cluster". By default, the middle key of the thumb cluster on each half is the spacebar.
 
