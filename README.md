@@ -110,7 +110,7 @@ Dimensions: Width: 128mm, Length: 196mm
 ### Current Versions of the Drift Keyboard  
 ---------------------------------------------------------------------------------
 
-- Version 4 (Drift Keyboard V4) - A 3D-Printer-friendly, smaller, 64-key version (ready soon!)  
+- Version 4 [(Drift Keyboard V4) Wireless](https://github.com/Timception/drift-v4-trackball-dongle) - A 3D-Printer-friendly, smaller, 63-key version  
 
 - Version 3 [(Drift Keyboard V3) Wireless](https://github.com/Timception/zmk-config-drift-v3-editor) - Drift V2, but with a Bluetooth Enabled MCU / [Nice!Nano](https://typeractive.xyz/products/nice-nano) using ZMK firmware  
 
